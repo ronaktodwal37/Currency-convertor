@@ -1,6 +1,6 @@
-// import { useState } from 'react'
-// import { InputBox } from './components'
-// import useCurrencyInfo from './hooks/useCurrencyInfo'
+import { useState } from 'react'
+import { InputBox } from './components'
+import useCurrencyInfo from './hooks/useCurrencyInfo'
 
 function App() {
   const [amount, setAmount] = useState(0)
@@ -9,7 +9,7 @@ function App() {
   const[convertedAmount, setconvertedAmount] = useState(0)
 
  
-  // const CurrencyInfo = useCurrencyInfo(from)
+  const CurrencyInfo = useCurrencyInfo(from)
 
   const options = Object.keys(CurrencyInfo)
 
