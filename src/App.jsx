@@ -9,7 +9,7 @@ function App() {
   const[convertedAmount, setconvertedAmount] = useState(0)
 
  
-  const CurrencyInfo = useCurrencyInfo(from)
+  // const CurrencyInfo = useCurrencyInfo(from)
 
   const options = Object.keys(CurrencyInfo)
 
