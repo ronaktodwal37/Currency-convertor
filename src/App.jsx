@@ -13,15 +13,15 @@ function App() {
 
   const options = Object.keys(CurrencyInfo)
 
-//   const swap = () =>{
-//     setFrom(to)
-//     setTo(from)
-//     setconvertedAmount(amount)
-//     setAmount(convertedAmount)
-// } 
+  const swap = () =>{
+    setFrom(to)
+    setTo(from)
+    setconvertedAmount(amount)
+    setAmount(convertedAmount)
+} 
 
 const convert = () => {
-  // setconvertedAmount(amount*CurrencyInfo[to])
+  setconvertedAmount(amount*CurrencyInfo[to])
 }
    return (
         <div
