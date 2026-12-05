@@ -21,7 +21,7 @@ function App() {
 } 
 
 const convert = () => {
-  setconvertedAmount(amount*CurrencyInfo[to])
+  // setconvertedAmount(amount*CurrencyInfo[to])
 }
    return (
         <div
