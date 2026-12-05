@@ -11,7 +11,7 @@ function App() {
  
   // const CurrencyInfo = useCurrencyInfo(from)
 
-  const options = Object.keys(CurrencyInfo)
+  // const options = Object.keys(CurrencyInfo)
 
   const swap = () =>{
     setFrom(to)
