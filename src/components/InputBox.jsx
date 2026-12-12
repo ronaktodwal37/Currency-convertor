@@ -6,8 +6,8 @@ function InputBox({
     // amount,
     // onAmountChange,
     // onCurrencyChange,
-    currencyOptions = [],
-    selectCurrency = "usd",
+    // currencyOptions = [],
+    // selectCurrency = "usd",
     amountDisable = false ,
     currencyDisable = false ,
     
