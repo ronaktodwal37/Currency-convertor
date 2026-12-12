@@ -2,7 +2,7 @@ import React , {useId} from 'react'
 
 
 function InputBox({
-    label,
+    // label,
     amount,
     onAmountChange,
     onCurrencyChange,
