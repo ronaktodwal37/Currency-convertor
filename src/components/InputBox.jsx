@@ -8,8 +8,8 @@ function InputBox({
     // onCurrencyChange,
     // currencyOptions = [],
     // selectCurrency = "usd",
-    amountDisable = false ,
-    currencyDisable = false ,
+    // amountDisable = false ,
+    // currencyDisable = false ,
     
     className = "",
 }) {
