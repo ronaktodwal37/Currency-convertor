@@ -2,8 +2,8 @@ import React , {useId} from 'react'
 
 
 function InputBox({
-    // label,
-    // amount,
+    label,
+    amount,
     // onAmountChange,
     // onCurrencyChange,
     // currencyOptions = [],
