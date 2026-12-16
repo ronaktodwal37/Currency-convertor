@@ -1,13 +1,13 @@
-// import React , {useId} from 'react'
+import React , {useId} from 'react'
 
 
 function InputBox({
     label,
-    amount,
-    onAmountChange,
-    onCurrencyChange,
-    currencyOptions = [],
-    selectCurrency = "usd",
+    // amount,
+    // onAmountChange,
+    // onCurrencyChange,
+    // currencyOptions = [],
+    // selectCurrency = "usd",
     amountDisable = false ,
     currencyDisable = false ,
     
